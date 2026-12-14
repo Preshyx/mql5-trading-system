@@ -42,6 +42,8 @@ A four-candle directional strategy focused on Gold and the M5 timeframe. Include
 - Source files have been prepared for public portfolio use.
 - Account-specific licence identifiers and checks have been removed from these public editions.
 - The duplicate v5.1 source file has been consolidated into one project.
+- A guard was added to the v4.0 EA to prevent a replacement pending order from being placed immediately after a fill is detected.
+- The T11 source retains its original 100% daily profit-target default. This is an unusually high setting and should be reviewed; it is not a recommendation.
 - Compilation, Strategy Tester validation, and live/demo performance have **not** been independently verified as part of this publication.
 
 ## Safety notes
